@@ -50,10 +50,7 @@
 
 (defun foreign-client-events (kind url)
   (let* ((cmd (client-command kind url))
-         (out (uiop:run-program cmd
-                                :output :string
-                                :error-output :string
-                                :ignore-error-status t)))
+         (out (ph:run-peer cmd)))
     (loop for line in (uiop:split-string out :separator '(#\newline))
           for parsed = (ignore-errors (parse-json-line line))
           when parsed

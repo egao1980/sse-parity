@@ -1,5 +1,5 @@
 (defsystem "sse-parity"
-  :version "0.1.2"
+  :version "0.1.3"
   :description "Interop canary: sse-protocol vs Node/Python SSE servers and clients"
   :author "egao1980"
   :license "MIT"
@@ -12,7 +12,7 @@
                "http-server-backend-hunchentoot"
                "alexandria"
                "uiop"
-               "usocket"
+               (:version "parity-harness" "0.1.0")
                "json-protocol"
                "json-backend-jzon"
                "rove")

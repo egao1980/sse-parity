@@ -1,5 +1,6 @@
 (defpackage #:sse-parity
   (:use #:cl)
+  (:local-nicknames (#:ph #:parity-harness))
   (:export #:*peer-root*
            #:peer-available-p
            #:with-peer-server
